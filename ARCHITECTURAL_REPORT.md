@@ -6,7 +6,7 @@
 
 ### What This Project Is
 Karnataka Weather is a full-stack, cinematic weather prediction web application. It is themed around the geography and culture of the Indian state of Karnataka. Users authenticate, select a district from an interactive SVG map, input atmospheric conditions through a premium orbital UI, and receive an AI-powered weather condition prediction rendered with a matching animated background, editorial content cards, travel recommendations, and contextual tips.
-
+    
 ### Main Objective
 To provide a visually premium, AI-backed weather condition prediction tool specific to Karnataka, India — combining machine learning inference with cinematic presentation, district-aware editorial content, and OAuth-integrated user accounts.
 
@@ -873,7 +873,7 @@ The confidence is `max(softmax(scores))` from the model, then boosted to the rul
   "humidity": 60.0,
   "pressure": 1010.0,
   "windSpeed": 20.0
-}
+} 
 ```
 
 **Validation**: All 5 fields must be present and `typeof === 'number'`. Returns 400 if invalid.
