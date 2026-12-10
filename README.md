@@ -10,11 +10,11 @@ The system uses a **Python FastAPI backend** with an XGBoost ML model for infere
 Frontend (Next.js 15, port 3000)           Backend (FastAPI, port 8000)
 ┌───────────────────────────┐              ┌──────────────────────────────┐
 │  SVG Map (30 districts)   │              │  XGBoost ML Model            │
-│  Portal (3 mode cards)    │──── fetch ──│  /predict                    │
+│  Portal (3 mode cards)    │──── fetch ───│  /predict                    │
 │  Predict (orbital sliders)│              │  LLM Summarizer (Gemini/Groq)│
 │  Result (cinematic)       │              │  /iot/create-session         │
-│  IoT Live Dashboard       │──── fetch ──│  /iot/sensor-data            │
-│  Intelligence Portal      │──── fetch ──│  /intelligence               │
+│  IoT Live Dashboard       │──── fetch ───│  /iot/sensor-data            │
+│  Intelligence Portal      │──── fetch ───│  /intelligence               │
 │  Intelligence Select      │              │  Open-Meteo + Overpass       │
 │  History                  │              │  Wikimedia Commons API       │
 │  Supabase Auth            │              │  IoT API key auth            │
@@ -22,9 +22,9 @@ Frontend (Next.js 15, port 3000)           Backend (FastAPI, port 8000)
 │  District/Place Data      │              │  Security headers            │
 │  CometCard 3D tilt        │              │                              │
 └───────────────────────────┘              └──────────────────────────────┘
-         │                                          │
-         │         Wokwi ESP32 Simulator            │
-         │    ┌─────────────────────────┐           │
+         │                                             │
+         │         Wokwi ESP32 Simulator               │
+         │    ┌─────────────────────────┐              │
          │    │  DHT22 (temp + humidity) │──HTTP POST──┘
          │    │  BMP180 (pressure)       │
          │    │  Potentiometer (wind)    │
