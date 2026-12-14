@@ -228,5 +228,5 @@ npm run lint         # ESLint
 | Auth state check causes layout shift | New `AuthPreloader` component in root layout preloads Supabase client in background |
 
 ## Dataset
-
+ 
 The XGBoost model is trained on Karnataka weather station data with 6 classes: **Sunny**, **Cloudy**, **PartlyCloudy**, **Rainy**, **Stormy**, **Windy**. Training data includes historical readings of humidity, pressure, wind speed, and temperature, augmented with 15 engineered features (temperature range, storm index, fog index, etc.).
